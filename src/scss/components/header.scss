@@ -1,6 +1,5 @@
 .header {
-  backdrop-filter: blur(15px);
-  background: rgba(255, 255, 255, 0.3);
+  background: transparent;
   padding: 6px 0;
   position: fixed;
   width: 100%;
@@ -8,17 +7,22 @@
   z-index: 10;
 
   @include media(desktop) {
-    padding: 11px 0;
+    padding: 12px 0;
   }
 }
 
 .header-container {
+  padding: 0 8px;
+
   @include media(desktop) {
     padding: 0 80px;
   }
 }
 
 .nav {
+  background: #371806;
+  border-radius: 4px;
+  padding: 6px 16px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -42,20 +46,19 @@
   @include media(desktop) {
     display: flex;
     align-items: center;
-    gap: 24px;
+    gap: 16px;
   }
 }
 
 .nav-list-link {
   border: 1px solid transparent;
-  border-radius: 50px;
   padding: 7px 11px;
-  font-family: 'Lato', sans-serif;
-  font-weight: 700;
+  font-family: 'Playfair Display', sans-serif;
+  font-weight: 400;
   font-size: 16px;
-  line-height: 1.5;
+  line-height: 1.3;
   text-align: center;
-  color: #47505c;
+  color: #faf9f6;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -67,8 +70,7 @@
   &:focus,
   &:active,
   &.active {
-    border-color: #f08080;
-    color: #f08080;
+    color: #e8c37f;
   }
 }
 
