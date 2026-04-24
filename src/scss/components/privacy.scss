@@ -1,5 +1,5 @@
 .policy-section {
-  background: #fff;
+  background: #ebe9dc;
   padding-top: 112px;
   padding-bottom: 60px;
 
@@ -10,13 +10,13 @@
 }
 
 .policy-main-title {
-  font-family: 'Raleway', sans-serif;
-  font-weight: 600;
+  font-family: 'Playfair Display', sans-serif;
+  font-weight: 400;
   font-size: 32px;
-  line-height: 1.28;
-  letter-spacing: 0.02em;
+  line-height: 1.08;
+  text-transform: uppercase;
   text-align: center;
-  color: #1a2b3c;
+  color: #454545;
   margin-bottom: 40px;
 
   @include media(desktop) {
@@ -25,12 +25,11 @@
 }
 
 .policy-title {
-  font-family: 'Lato', sans-serif;
+  font-family: 'Open Sans', sans-serif;
   font-weight: 600;
   font-size: 18px;
-  line-height: 1.5;
-  letter-spacing: 0.02em;
-  color: #1a2b3c;
+  line-height: 1.36;
+  color: #454545;
   margin-bottom: 16px;
 
   @include media(desktop) {
@@ -39,12 +38,11 @@
 }
 
 .policy-text {
-  font-family: 'Lato', sans-serif;
+  font-family: 'Open Sans', sans-serif;
   font-weight: 400;
   font-size: 16px;
-  line-height: 1.5;
-  letter-spacing: 0.02em;
-  color: #1a2b3c;
+  line-height: 1.36;
+  color: #454545;
 
   &:not(:last-child) {
     margin-bottom: 16px;
@@ -61,12 +59,11 @@
 }
 
 .policy-item {
-  font-family: 'Lato', sans-serif;
+  font-family: 'Open Sans', sans-serif;
   font-weight: 400;
   font-size: 16px;
-  line-height: 1.5;
-  letter-spacing: 0.02em;
-  color: #1a2b3c;
+  line-height: 1.36;
+  color: #454545;
   margin-bottom: 8px;
 
   &:last-child {

@@ -75,9 +75,9 @@ html {
 }
 
 .section {
-  scroll-margin-top: 52px;
+  scroll-margin-top: 58px;
 
   @include media(desktop) {
-    scroll-margin-top: 62px;
+    scroll-margin-top: 64px;
   }
 }

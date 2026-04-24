@@ -1,4 +1,6 @@
 .mechanics-section {
+  background: #f6f6ec;
+
   @include media(desktop) {
   }
 }
@@ -9,16 +11,11 @@
   margin-left: auto;
   margin-right: auto;
   max-width: 375px;
-  background-image: url(../img/mechanics/mechanics-bg-mob.png);
-  background-repeat: no-repeat;
-  background-position: top center;
-  background-size: cover;
 
   @include media(desktop) {
     padding-top: 72px;
     padding-bottom: 72px;
     max-width: 1440px;
-    background-image: url(../img/mechanics/mechanics-bg-desk.png);
   }
 }
 
@@ -27,75 +24,108 @@
   }
 }
 
-.mechanics-title {
-  @include media(desktop) {
-  }
-}
-
-.mechanics-subtitle {
-  font-family: 'Lato', sans-serif;
-  font-weight: 600;
-  font-size: 18px;
-  line-height: 1.5;
-  letter-spacing: 0.02em;
-  text-align: center;
-  color: #47505c;
-  margin-bottom: 32px;
-
-  @include media(desktop) {
-    font-size: 20px;
-    max-width: 572px;
-    margin-left: auto;
-    margin-right: auto;
-    margin-bottom: 48px;
-  }
-}
-
 .mechanics-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  @include media(desktop) {
+    flex-direction: row;
+    align-items: center;
+    gap: 48px;
+  }
+}
+
+.mechanics-img-wrapper {
+  width: 100%;
+  max-width: 684px;
+
+  @include media(desktop) {
+  }
+}
+
+.mechanics-img {
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 16px;
+
+  @include media(desktop) {
+    min-width: 684px;
+  }
+}
+
+.mechanics-bottom-text {
+  font-family: 'Open Sans', sans-serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.44;
+  text-align: right;
+  color: #454545;
+  max-width: 268px;
+  margin-left: auto;
+
+  @include media(desktop) {
+    font-size: 16px;
+  }
+}
+
+.mechanics-text-wrapper {
+  @include media(desktop) {
+    width: 100%;
+    max-width: 580px;
+  }
+}
+
+.mechanics-chapter {
+  @include media(desktop) {
+  }
+}
+
+.mechanics-title {
+  text-align: left;
+  margin-left: 54px;
+
   @include media(desktop) {
   }
 }
 
 .mechanics-list {
   display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
+  flex-direction: column;
+  gap: 16px;
 
   @include media(desktop) {
-    flex-wrap: nowrap;
-    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
     align-items: start;
-    gap: 48px;
   }
 }
 
 .mechanics-list-item {
   display: flex;
-  flex-direction: column;
-  align-items: center;
+  align-items: start;
   gap: 16px;
   width: 100%;
-  max-width: 160px;
 
   @include media(desktop) {
-    max-width: 220px;
+    max-width: 282px;
   }
 }
 
 .mechanics-icon {
+  min-width: 24px;
+
   @include media(desktop) {
-    font-size: 20px;
   }
 }
 
 .mechanics-item-text {
-  font-family: 'Lato', sans-serif;
+  font-family: 'Open Sans', sans-serif;
   font-weight: 400;
   font-size: 16px;
-  line-height: 1.5;
-  letter-spacing: 0.02em;
-  text-align: center;
-  color: #47505c;
+  line-height: 1.36;
+  color: #371806;
 
   @include media(desktop) {
     font-size: 18px;

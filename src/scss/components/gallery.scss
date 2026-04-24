@@ -1,5 +1,5 @@
 .gallery-section {
-  background: #042755;
+  background: #f6f6ec;
 
   @include media(desktop) {
   }
@@ -31,27 +31,9 @@
 }
 
 .gallery-title {
-  color: #fff;
-
-  @include media(desktop) {
-  }
-}
-
-.gallery-subtitle {
-  font-family: 'Lato', sans-serif;
-  font-weight: 600;
-  font-size: 18px;
-  line-height: 1.5;
-  letter-spacing: 0.02em;
-  text-align: center;
-  color: #fff;
   margin-bottom: 32px;
 
   @include media(desktop) {
-    font-size: 20px;
-    max-width: 640px;
-    margin-left: auto;
-    margin-right: auto;
     margin-bottom: 48px;
   }
 }
@@ -60,6 +42,7 @@
   max-width: 343px;
   margin-left: auto;
   margin-right: auto;
+  overflow: hidden;
 
   @include media(desktop) {
     max-width: 1440px;
@@ -72,10 +55,6 @@
 
 .gallery-swiper-wrapper {
   @include media(desktop) {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 48px;
   }
 }
 
@@ -84,16 +63,57 @@
   max-width: 343px;
 
   @include media(desktop) {
-    max-width: 304px;
-    width: 100% !important;
-
-    &:nth-child(2) {
-      max-width: 607px;
-    }
+    max-width: 1312px;
   }
 }
 
 .gallery-img {
+  @include media(desktop) {
+  }
+}
+
+.gallery-progress {
+  margin-top: 24px;
+  display: flex;
+  justify-content: center;
+
+  @include media(desktop) {
+  }
+}
+
+.gallery-progress-line {
+  background: #fff;
+  border-radius: 50px;
+  width: 100%;
+  max-width: 343px;
+  height: 10px;
+  cursor: pointer;
+  position: relative;
+
+  @include media(desktop) {
+    max-width: 1312px;
+  }
+}
+
+.gallery-progress-dot {
+  background: #371905;
+  border-radius: 50px;
+  width: 132px;
+  height: 10px;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  transition: transform 0.2s ease;
+  cursor: grab;
+
+  @include media(desktop) {
+  }
+}
+
+.gallery-progress-dot:active {
+  cursor: grabbing;
+
   @include media(desktop) {
   }
 }

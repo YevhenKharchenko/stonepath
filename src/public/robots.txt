@@ -3,4 +3,4 @@ Disallow: /admin/
 Disallow: /private/
 Allow: /
 
-Sitemap: https://windvalley.online/sitemap.xml
+Sitemap: https://stonepath.pro/sitemap.xml

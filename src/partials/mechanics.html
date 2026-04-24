@@ -2,45 +2,82 @@
   <div class="mechanics-bg-wrapper">
     <div class="container mechanics-container">
       <div class="mechanics-content-wrapper">
-        <h2 class="section-title">Core Mechanics</h2>
-        <p class="mechanics-subtitle">
-          Later levels get pretty complex - you're juggling several wind
-          currents at once, trying to keep everything flowing smoothly.
-        </p>
-        <ul class="mechanics-list">
-          <li class="mechanics-list-item">
-            <svg class="mechanics-icon" width="64" height="64">
-              <use href="./img/sprite.svg#icon-mechanics1"></use>
-            </svg>
-            <p class="mechanics-item-text">
-              Redirect wind currents to influence movement
-            </p>
-          </li>
-          <li class="mechanics-list-item">
-            <svg class="mechanics-icon" width="64" height="64">
-              <use href="./img/sprite.svg#icon-mechanics2"></use>
-            </svg>
-            <p class="mechanics-item-text">
-              Guide flock formations safely across gaps
-            </p>
-          </li>
-          <li class="mechanics-list-item">
-            <svg class="mechanics-icon" width="64" height="64">
-              <use href="./img/sprite.svg#icon-mechanics3"></use>
-            </svg>
-            <p class="mechanics-item-text">
-              Avoid storm pockets and unstable air zones
-            </p>
-          </li>
-          <li class="mechanics-list-item">
-            <svg class="mechanics-icon" width="64" height="64">
-              <use href="./img/sprite.svg#icon-mechanics4"></use>
-            </svg>
-            <p class="mechanics-item-text">
-              Use floating structures as navigation anchors
-            </p>
-          </li>
-        </ul>
+        <div class="mechanics-img-wrapper">
+          <picture>
+            <source
+              srcset="./img/mechanics/mechanics-img-desk.png"
+              media="(min-width: 1440px)"
+              width="684"
+              height="374" />
+            <source
+              srcset="./img/mechanics/mechanics-img-mob.png"
+              width="343"
+              height="195" />
+            <img
+              class="mechanics-img"
+              src="./img/mechanics/mechanics-img-mob.png"
+              alt="Screenshot of the game"
+              width="343"
+              height="195"
+              loading="lazy"
+          /></picture>
+          <p class="mechanics-bottom-text">
+            Later stages introduce split paths, bridges, and dynamic obstacles.
+          </p>
+        </div>
+        <div class="mechanics-text-wrapper">
+          <p class="section-chapter mechanics-chapter">CHAPTER II</p>
+          <h2 class="section-title mechanics-title">Gameplay System</h2>
+          <ul class="mechanics-list">
+            <li class="mechanics-list-item">
+              <svg class="mechanics-icon" width="24" height="24">
+                <use href="./img/sprite.svg#icon-gameplay1"></use>
+              </svg>
+              <p class="mechanics-item-text">
+                Place stone tiles onto empty grid spaces
+              </p>
+            </li>
+            <li class="mechanics-list-item">
+              <svg class="mechanics-icon" width="24" height="24">
+                <use href="./img/sprite.svg#icon-gameplay2"></use>
+              </svg>
+              <p class="mechanics-item-text">
+                Rotate tiles to match path direction
+              </p>
+            </li>
+            <li class="mechanics-list-item">
+              <svg class="mechanics-icon" width="24" height="24">
+                <use href="./img/sprite.svg#icon-gameplay3"></use>
+              </svg>
+              <p class="mechanics-item-text">Connect start and finish points</p>
+            </li>
+            <li class="mechanics-list-item">
+              <svg class="mechanics-icon" width="24" height="24">
+                <use href="./img/sprite.svg#icon-gameplay4"></use>
+              </svg>
+              <p class="mechanics-item-text">
+                Avoid blocked or unstable terrain
+              </p>
+            </li>
+            <li class="mechanics-list-item">
+              <svg class="mechanics-icon" width="24" height="24">
+                <use href="./img/sprite.svg#icon-gameplay5"></use>
+              </svg>
+              <p class="mechanics-item-text">
+                Complete within move limits (advanced levels)
+              </p>
+            </li>
+            <li class="mechanics-list-item">
+              <svg class="mechanics-icon" width="24" height="24">
+                <use href="./img/sprite.svg#icon-gameplay6"></use>
+              </svg>
+              <p class="mechanics-item-text">
+                Bridge the shifting gaps of history using dynamic obstacles to
+                your advantage.
+              </p>
+            </li>
+          </ul>
+        </div>
       </div>
     </div>
   </div>
